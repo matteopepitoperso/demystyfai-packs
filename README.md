@@ -1,4 +1,4 @@
-# demysty.ai packs
+# demystify.ai packs
 
 Small folders of plain text files that make Claude Code (and other AI coding tools that read project files) work better for you: a memory that survives between sessions, routines that run on a schedule, skills for repeatable jobs, and a learnings log that stops the same mistake twice.
 
@@ -25,7 +25,7 @@ Each pack folder has its own README with what to edit first.
 
 ## Where these come from
 
-They are the working files behind [demysty.ai](https://demystyfai.com): a guided install for Claude Code and friends, tested one-prompt builds, and a weekly AI newsletter. This repository is a read-only mirror of the `packs/` folder of the source repository: improvements land there and are copied here automatically, so please open an issue here rather than a pull request.
+They are the working files behind [demystify.ai](https://demystyfai.com): a guided install for Claude Code and friends, tested one-prompt builds, and a weekly AI newsletter. This repository is a read-only mirror of the `packs/` folder of the source repository: improvements land there and are copied here automatically, so please open an issue here rather than a pull request.
 
 ## Licence
 
